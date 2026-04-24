@@ -1,9 +1,7 @@
-flask
-crewai
-google-generativeai
-google-api-python-client
-google-auth
-google-auth-oauthlib
-google-auth-httplib2
-python-dotenv
-requests
+chromadb==1.1.1
+langchain==0.0.353
+langchain-community==0.0.20
+ollama==0.1.7
+sentence-transformers==5.4.1
+requests==2.32.5
+langchain-chroma==1.1.0
